@@ -381,9 +381,8 @@ function UmbraKeyboardVirtualDispatcher(event,Window){
 };
 
 function UmbraSmartInputsResolver(event,Window){
-    let document = UmbraCoreBrute.UmbraDOM.UmbraWindows[Window];
     let ActiveElement = document.activeElement;
-    if(Object.keys(UmbraCoreBrute.UmbraLogic.UmbraSmartInputs).includes(ActiveElement.id)){
+    if(Object.keys(UmbraCoreBrute.UmbraLogic.UmbraSmartInputs).includes(document.activeElement.id)){
 
 let Input = document.getElementById(ActiveElement.id);
 let SmartInput = ActiveElement.id;

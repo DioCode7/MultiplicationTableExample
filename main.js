@@ -36,9 +36,12 @@ function GenerateMultiplicationObj(Number){
   return Table;
 };
 
+let Numbers = ['1','2','3','4','5','6','7','8','9','10'];
+
 function GenerateMultiplicationTable(){
+    console.error("SmartInputs",UmbraCore.UmbraLogic.UmbraSmartInputs)
     let Number = document.getElementById("MultiplicationNumberInput").value;
-    if(Number){
+    if(Number && Numbers.includes(Number)){
     let Table = GenerateMultiplicationObj(document.getElementById("MultiplicationNumberInput").value);
     console.log("Table",Table);
     let TableDOM = {};
@@ -75,7 +78,7 @@ function GenerateMultiplicationTable(){
         }
     
     }else{
-        alert("Please enter a number");
+        alert("Please enter a number between 1 and 10");
     };
 };
 

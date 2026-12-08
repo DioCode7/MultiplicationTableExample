@@ -15,8 +15,8 @@ UmbraTranslationsNexus.Add("HeaderTitleTranslation",{
 );
 
 UmbraTranslationsNexus.Add("TopContainerTextTranslation",{
-   "Pt-Br":"Insira um número para gerar a tabuada correspondente",
-   "En":"Enter a number to generate the corresponding multiplication table:",
+   "Pt-Br":"Insira um número entre 1 e 10 para gerar a tabuada correspondente",
+   "En":"Enter a number between 1 and 10 to generate the corresponding multiplication table:",
 },
 );
 

@@ -970,7 +970,7 @@ UmbraCoreBrute.UmbraDOM.UiModule.UmbraApplyStyle(Id,{},'Declared',true);
 function PresetConfigResolve(Preset,Config,Element){
     let FinalPreset = Preset;
 if(Config.RecursiveId == true){
-    console.error('fsdfsfsdfsfsdfsdfssdfas',Preset,Element);
+  
 
 FinalPreset = UmbraPresetRecursiveIdMerge(Preset,Element);
 };

@@ -53,7 +53,7 @@ export let MainPageLayoutBlueprint = {
                 Id:"MultiplicationNumberInput",
                 Type:"input",
                 UmbraClass:"BasicInputClass",
-                MaxCharacters:2,
+               
                 Regex:"Numbers",
                 Style:{
                 marginTop:"10px",
