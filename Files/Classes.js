@@ -43,7 +43,8 @@ UmbraClassesControl.Create("TextClass",{
         width:"100px",
         height:"30px",
         borderRadius:"5px",
-        boxShadow:["0px 0px 10px rgba(0, 0, 0, 0.8)","0px 0px 10px rgba(255, 255, 255, 0.8)"],
+        backgroundColor:['white','rgb(10,10,10)'],
+        boxShadow:["0px 0px 10px rgba(0, 0, 0, 0.8)","0px 0px 10px rgba(255, 255, 255, 0.31)"],
         border:'none',
         textAlign:"center",
 
@@ -59,7 +60,7 @@ UmbraClassesControl.Create("TextClass",{
         width:"80px",
         height:"15px",
         borderRadius:"5px",
-        boxShadow:["0px 0px 10px rgba(0, 0, 0, 0.8)","0px 0px 10px rgba(255, 255, 255, 0.8)"],
+        boxShadow:["0px 0px 10px rgba(0, 0, 0, 0.8)","0px 0px 10px rgba(255, 255, 255, 0.16)"],
         border:'none',
         backgroundColor:["rgb(240, 240, 240)","rgb(50, 50, 50)"],
         cursor:"pointer",
